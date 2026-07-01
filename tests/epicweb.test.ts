@@ -5,7 +5,7 @@ test('displays the page heading', async ({page}) => {
 
     await expect(
         page.getByRole('heading', {
-            name: ''
+            name: 'Full Stack Workshop Training for Professional Web Developers'
         }),
     ).toBeVisible()
 })
